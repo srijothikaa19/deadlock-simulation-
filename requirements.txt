@@ -1,0 +1,4 @@
+pygame==2.6.1
+
+## I have also installed these packages, but they are not strictly necessary for pygame to run:
+auto-py-to-exe ## it basically converts python scripts to .exe files
